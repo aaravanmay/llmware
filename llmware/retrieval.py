@@ -1714,6 +1714,8 @@ class Query:
                 before_text += before_block["text"]
                 pre_blocks.append(before_block)
 
+            block_id -= 1  # Decrement block_id for next iteration (mirrors expand_text_result_after)
+
         output = {"expanded_text": before_text, "results": pre_blocks}
 
         return output
